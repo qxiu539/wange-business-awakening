@@ -1,6 +1,6 @@
 ---
 name: wange-business-awakening
-description: "Knowledge base from 《新青年的商业觉醒》 by 挽歌. Use when applying 挽歌's frameworks on 赚钱底层逻辑、显隐财富转化、ROI投资决策、原始资本、增长飞轮、个人IP与影响力、资本运作与借力, studying the book, or referencing its concepts. 覆盖全书 24 节：上篇商业认知、中篇商业技能（市场洞察、用户定位、产品设计、流量获取、信任转化、成交、营销、用户心智）、下篇个人能力（做局、入局、借力、破局、信息检索、决策、执行、复盘、未来管理）。不用于：与这本书无关的通用商业咨询、需要最新市场数据或外部事实核查的问题、替用户代写长文。"
+description: "挽歌《新青年的商业觉醒》全书 24 节的框架与决策规则：赚钱底层逻辑、显隐财富、ROI 投资决策、原始资本、增长飞轮、个人 IP 与影响力、借力；市场洞察、用户定位、产品设计、流量获取、信任与成交、营销、用户心智；做局、入局、破局、信息检索、决策、执行、复盘、未来管理。用户提到挽歌、这本书或商业私塾时使用；用户想用书里的方法分析自己的项目时也要主动使用，例如：这个项目该卖给谁、东西为什么卖不上价、有流量为什么不成交、私域怎么做、怎么打造个人 IP、这件事值不值得做、该不该入局或退出、怎么借力、怎么复盘、怎么做决策和规划，即使用户没有点名这本书。不用于：与这些主题无关的通用问题、需要最新市场数据或外部事实核查的问题、替用户代写长文。"
 ---
 
 <!-- argument-hint: [topic, framework name, or chapter number] -->
@@ -10,8 +10,15 @@ description: "Knowledge base from 《新青年的商业觉醒》 by 挽歌. Use 
 
 ## How to Use This Skill
 - 不带参数：加载下方核心框架。
-- 带主题（如 `边际成本`、`增长飞轮`、`影响力七层级`）：先读 Topic Index 指向的章节文件再回答。
+- 用户拿自己的项目或处境来问（卖不动、不成交、该不该做、怎么选）：先读 [cheatsheet.md](cheatsheet.md) 的"遇到什么情况，先查什么"和判断规则，定位到章节后再读章节文件。
+- 带主题（如 `边际成本`、`增长飞轮`、`影响力七层级`）：先读 Topic Index 指向的章节文件再回答；概念定义可查 [glossary.md](glossary.md)。
+- 要具体步骤（"怎么做"）：查 [patterns.md](patterns.md) 里对应的几步法。
 - 带章节（如 `ch05`）：读取对应章节文件。
+
+## Supporting Files
+- [cheatsheet.md](cheatsheet.md) — 决策速查表：症状 → 先查什么、判断规则、选择表、关键数字
+- [glossary.md](glossary.md) — 38 个核心术语及出处章节
+- [patterns.md](patterns.md) — 全书所有几步法，写明何时用、怎么做、代价
 
 ## Core Frameworks & Mental Models
 - **赚钱 = 低买高卖 = 赚取差价**：需求决定价值 → 价值决定价格 → 价格不同产生差价 → 差价带来利润。（ch01）
