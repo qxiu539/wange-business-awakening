@@ -8,7 +8,7 @@
     {
       "name": "wange-business-awakening",
       "description": "《新青年的商业觉醒》（挽歌）24 节读书笔记 Skill：商业认知、商业技能、个人能力。",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "source": "./",
       "skills": [
         "./"
