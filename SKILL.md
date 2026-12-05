@@ -1,6 +1,6 @@
 ---
 name: wange-business-awakening
-description: "Knowledge base from 《新青年的商业觉醒》 by 挽歌. Use when applying 挽歌's frameworks on 赚钱底层逻辑、显隐财富转化、ROI投资决策、原始资本、增长飞轮、个人IP与影响力、资本运作与借力, studying the book, or referencing its concepts. 覆盖全书 24 节：上篇商业认知、中篇商业技能（市场洞察、用户定位、产品设计、流量获取、信任转化、成交、营销、用户心智）、下篇个人能力（做局、入局、借力、破局、信息检索、决策、执行、复盘、未来管理）。"
+description: "Knowledge base from 《新青年的商业觉醒》 by 挽歌. Use when applying 挽歌's frameworks on 赚钱底层逻辑、显隐财富转化、ROI投资决策、原始资本、增长飞轮、个人IP与影响力、资本运作与借力, studying the book, or referencing its concepts. 覆盖全书 24 节：上篇商业认知、中篇商业技能（市场洞察、用户定位、产品设计、流量获取、信任转化、成交、营销、用户心智）、下篇个人能力（做局、入局、借力、破局、信息检索、决策、执行、复盘、未来管理）。不用于：与这本书无关的通用商业咨询、需要最新市场数据或外部事实核查的问题、替用户代写长文。"
 ---
 
 <!-- argument-hint: [topic, framework name, or chapter number] -->

@@ -1,0 +1,18 @@
+{
+  "name": "qxiu539",
+  "description": "qxiu539 的 Agent Skills。",
+  "owner": {
+    "name": "qxiu539"
+  },
+  "plugins": [
+    {
+      "name": "wange-business-awakening",
+      "description": "《新青年的商业觉醒》（挽歌）24 节读书笔记 Skill：商业认知、商业技能、个人能力。",
+      "version": "1.0.0",
+      "source": "./",
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}

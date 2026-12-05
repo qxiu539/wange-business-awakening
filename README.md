@@ -4,11 +4,32 @@
 
 ## 安装
 
+**方式一：插件安装（推荐，可跟随更新）**
+
+在 Claude Code 里输入：
+
+```text
+/plugin install wange-business-awakening --marketplace qxiu539/wange-business-awakening
+```
+
+较早版本的 Claude Code 分两步：
+
+```text
+/plugin marketplace add qxiu539/wange-business-awakening
+/plugin install wange-business-awakening@qxiu539
+```
+
+更新：在 `/plugin` 的 Installed 里选它点 Update now，或运行 `claude plugin update wange-business-awakening@qxiu539`。插件方式装的 Skill 带前缀：`/wange-business-awakening:wange-business-awakening`。
+
+**方式二：手动复制目录**
+
 ```bash
 git clone https://github.com/qxiu539/wange-business-awakening.git ~/.agents/skills/wange-business-awakening
 # Claude Code 另需软链：
 ln -sfn ~/.agents/skills/wange-business-awakening ~/.claude/skills/wange-business-awakening
 ```
+
+Codex 等读取 `~/.agents/skills/` 的 Agent 不需要软链。两种方式只留一种，避免同一个 Skill 出现两份。
 
 ## 使用
 
