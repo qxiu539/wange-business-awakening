@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-git clone <本仓库地址> ~/.agents/skills/wange-business-awakening
+git clone https://github.com/qxiu539/wange-business-awakening.git ~/.agents/skills/wange-business-awakening
 # Claude Code 另需软链：
 ln -sfn ~/.agents/skills/wange-business-awakening ~/.claude/skills/wange-business-awakening
 ```
