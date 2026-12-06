@@ -35,7 +35,15 @@ Codex 等读取 `~/.agents/skills/` 的 Agent 不需要软链。两种方式只�
 
 ## 使用
 
-在 Claude Code 中输入 `/wange-business-awakening <主题或章节>`，例如 `/wange-business-awakening 增长飞轮`、`/wange-business-awakening ch05`。
+装好后不用点名这本书，直接说你的事就行。最省事的问法：
+
+```text
+我在做___，卖给___，现在卡在___。给我一个这周能试的方案。
+```
+
+例如："我大二，想接单帮别人做 AI PPT，不知道值不值得花时间。"不知道能问什么，就问"这个 Skill 能做什么"。
+
+想查某个概念或章节，在 Claude Code 中输入 `/wange-business-awakening <主题或章节>`，例如 `/wange-business-awakening 增长飞轮`、`/wange-business-awakening ch05`。
 
 ## 说明
 
