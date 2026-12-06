@@ -6,15 +6,11 @@
 
 ## 安装
 
-**方式一：插件安装（推荐，可跟随更新）**
+不同工具的安装方法不一样。`/plugin` 开头的命令只有 Claude Code 支持，其他工具用 `git clone` 安装。
+
+**Claude Code（插件安装，可跟随更新）**
 
 在 Claude Code 里输入：
-
-```text
-/plugin install wange --marketplace qxiu539/wange-business-awakening
-```
-
-较早版本的 Claude Code 分两步：
 
 ```text
 /plugin marketplace add qxiu539/wange-business-awakening
@@ -25,15 +21,35 @@
 
 从 1.x 升级（旧插件名 `wange-business-awakening`）：先运行 `claude plugin uninstall wange-business-awakening@qxiu539`，再按上面的命令安装 `wange`。
 
-**方式二：手动复制目录**
+**Codex**
+
+Codex 会读取 `~/.agents/skills/`，clone 到这里即可：
 
 ```bash
 git clone https://github.com/qxiu539/wange-business-awakening.git ~/.agents/skills/business-awakening
-# Claude Code 另需软链：
+```
+
+**WorkBuddy**
+
+WorkBuddy 读取自己的 `~/.workbuddy/skills/`：
+
+```bash
+git clone https://github.com/qxiu539/wange-business-awakening.git ~/.workbuddy/skills/business-awakening
+```
+
+**Claude Code 手动安装（不用插件时）**
+
+```bash
+git clone https://github.com/qxiu539/wange-business-awakening.git ~/.agents/skills/business-awakening
 ln -sfn ~/.agents/skills/business-awakening ~/.claude/skills/business-awakening
 ```
 
-Codex 等读取 `~/.agents/skills/` 的 Agent 不需要软链。两种方式只留一种，避免同一个 Skill 出现两份。
+同一个工具里，插件安装和手动安装只留一种，避免同一个 Skill 出现两份。
+
+**安装后**
+
+- 技能列表在会话开始时加载，装好后要新开一个会话才能用。
+- 用 `git clone` 安装的，更新时在安装目录运行 `git pull`，例如 `git -C ~/.agents/skills/business-awakening pull`。
 
 ## 使用
 
